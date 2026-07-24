@@ -1,5 +1,9 @@
 '''
 
+
+
+
+
 1.what is selenium
 
 selenium is free or open source tool used for automating web based applications.
