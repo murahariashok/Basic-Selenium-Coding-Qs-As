@@ -1,0 +1,10 @@
+{
+    "name": "Ashok",
+    "age": 28,
+    "city": "Hyderabad",
+    "skills": ["Python", "Selenium", "API"],
+    "address": {
+        "state": "Telangana",
+        "country": "India"
+    }
+}

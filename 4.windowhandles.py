@@ -16,6 +16,7 @@ driver.find_element(By.XPATH,'//a[contains(text(),"OrangeHRM, Inc")]').click()
 time.sleep(3)
 all_handles = driver.window_handles
 print(f"All Window Handles: {all_handles}")
+print(type(all_handles))
 
 for handle in all_handles:
     driver.switch_to.window(handle)
